@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# uv / virtualenv
+.venv/
+
+# Test & tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Secrets and local files
+.env
+.env.*
+!.env.example
+*.torrent
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
