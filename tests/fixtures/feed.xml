@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>IPTorrents :: ubuntu</title>
+    <link>https://iptorrents.com/t</link>
+    <description>IPTorrents RSS feed</description>
+    <item>
+      <title>Ubuntu 24.04.1 Desktop amd64</title>
+      <link>https://iptorrents.com/t/2198649</link>
+      <guid isPermaLink="true">https://iptorrents.com/t/2198649</guid>
+      <pubDate>Mon, 01 Dec 2025 09:15:00 +0000</pubDate>
+      <description>17.3 GB; Movie/4K (S:73 L:1)</description>
+      <enclosure url="https://iptorrents.com/download.php/2198649/Ubuntu.24.04.1.Desktop.amd64.torrent?torrent_pass=tpsecret123" length="18575738754" type="application/x-bittorrent" />
+    </item>
+    <item>
+      <title>Ubuntu Server 24.04 LTS</title>
+      <link>https://iptorrents.com/t/2198650</link>
+      <guid isPermaLink="true">https://iptorrents.com/t/2198650</guid>
+      <pubDate>Tue, 02 Dec 2025 18:45:30 GMT</pubDate>
+      <description>2.6 GB; Applications/Linux (S:120 L:7)</description>
+      <enclosure url="https://iptorrents.com/download.php/2198650/Ubuntu.Server.24.04.LTS.torrent?torrent_pass=tpsecret123" length="2783969280" type="application/x-bittorrent" />
+    </item>
+    <item>
+      <title>Ubuntu Freeleech Movie Pack</title>
+      <link>https://iptorrents.com/t/2198651</link>
+      <guid>2198651</guid>
+      <pubDate>Wed, 03 Dec 2025 07:00:00 GMT</pubDate>
+      <description>700.00 MB; Movies/HD (S:1,024 L:56) [Freeleech]</description>
+      <enclosure url="https://iptorrents.com/download.php/2198651/Ubuntu.Freeleech.Movie.Pack.torrent?torrent_pass=tpsecret123" length="733999104" type="application/x-bittorrent" />
+    </item>
+    <item>
+      <title>Ubuntu Handbook</title>
+      <link>https://iptorrents.com/t/2198652</link>
+      <pubDate>Thu, 04 Dec 2025 12:00:00 +0100</pubDate>
+      <description>512 MB; Books/Ebooks (S:10 L:2)</description>
+    </item>
+    <item>
+      <title>Broken item without a torrent link</title>
+    </item>
+  </channel>
+</rss>
