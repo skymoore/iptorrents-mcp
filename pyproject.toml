@@ -1,6 +1,6 @@
 [project]
 name = "iptorrents-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "IPTorrents MCP server (RSS + HTML sources) and Click CLI"
 readme = "README.md"
 license = "MIT"
