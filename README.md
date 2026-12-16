@@ -11,6 +11,26 @@ torrents, fetching torrent details and downloading `.torrent` files from
 - pydantic v2 models, typed errors, modern `lxml` parsing (no BeautifulSoup), async `httpx`.
 - Fully offline test suite (saved HTML/RSS fixtures + mocked HTTP transport).
 
+## Install from PyPI
+
+```bash
+uvx --from iptorrents-mcp iptorrents --help      # or: uv tool install iptorrents-mcp
+```
+
+MCP client config (stdio):
+
+```json
+{
+  "mcpServers": {
+    "iptorrents": {
+      "command": "uvx",
+      "args": ["--from", "iptorrents-mcp", "iptorrents", "serve", "--transport", "stdio"],
+      "env": { "IPTORRENTS_SOURCE": "rss", "IPTORRENTS_PASSKEY": "…", "IPTORRENTS_UID": "…" }
+    }
+  }
+}
+```
+
 ## Quick start (uv)
 
 Requires Python >= 3.12 and [uv](https://docs.astral.sh/uv/).

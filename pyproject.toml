@@ -1,10 +1,19 @@
 [project]
 name = "iptorrents-mcp"
 version = "0.1.0"
-description = "Clean-room IPTorrents MCP server (streamable HTTP) and Click CLI"
+description = "IPTorrents MCP server (RSS + HTML sources) and Click CLI"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 authors = [{ name = "Sky Moore", email = "i@msky.me" }]
+keywords = ["iptorrents", "mcp", "torrents", "model-context-protocol", "click"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
 dependencies = [
     "fastmcp==4.2.10",
     "httpx==0.29.0",
@@ -14,6 +23,11 @@ dependencies = [
     "python-dotenv==1.2.4",
     "click==8.5.1",
 ]
+
+[project.urls]
+Homepage = "https://github.com/skymoore/iptorrents-mcp"
+Repository = "https://github.com/skymoore/iptorrents-mcp"
+Issues = "https://github.com/skymoore/iptorrents-mcp/issues"
 
 [project.scripts]
 iptorrents = "iptorrents_mcp.cli:main"
